@@ -4472,3 +4472,94 @@ input[type="date"]::-webkit-calendar-picker-indicator {
     height: 34px !important;
   }
 }
+
+
+/* ==========================================================================
+   High-Contrast Image Overlays, Solid Overlay Pills & Anchor Scroll Offset
+   ========================================================================== */
+section[id],
+div[id] {
+  scroll-margin-top: 96px;
+}
+
+.retina-visual-box__overlay,
+.mosaic-card__caption {
+  background: linear-gradient(180deg, rgba(4, 14, 29, 0.08) 0%, rgba(4, 14, 29, 0.86) 28%, rgba(4, 14, 29, 0.97) 100%) !important;
+  padding: 32px 28px !important;
+}
+
+.bento-featured__overlay,
+.habits-visual-panel .hero-architectural__overlay {
+  background: linear-gradient(180deg, rgba(4, 14, 29, 0.25) 0%, rgba(4, 14, 29, 0.88) 52%, rgba(4, 14, 29, 0.97) 100%) !important;
+}
+
+/* Solid High-Contrast Pills & Badges Inside Any Image Overlay */
+.retina-visual-box__overlay .bento-pill,
+.bento-featured__content .bento-pill,
+.habits-visual-panel__content .bento-pill,
+.mosaic-card__caption .bento-pill,
+.dept-flagship-card__tag,
+.doctor-status-pill {
+  background-color: #061326 !important;
+  color: #FFFFFF !important;
+  border: 1.5px solid #8FAAC3 !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45) !important;
+  width: fit-content;
+}
+
+/* Ensure All Buttons & Text Inside Overlay Panels Have Maximum Contrast */
+.retina-visual-box__overlay h3,
+.bento-featured__content h3,
+.habits-visual-panel__content h2,
+.habits-visual-panel__content h3,
+.mosaic-card__caption h3 {
+  color: #FFFFFF !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+.retina-visual-box__overlay p,
+.bento-featured__content p,
+.habits-visual-panel__content p,
+.mosaic-card__caption p {
+  color: #F1F5F9 !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+
+/* ==========================================================================
+   Strict Horizontal Alignment for Inner Card Spec Boxes, Paragraphs & Footers
+   ========================================================================== */
+.iol-card > div:first-child,
+.laser-card > div:first-child,
+.purpose-card > div:first-child,
+.touchpoint-card > div:first-child,
+.contact-hub-card > div:first-child,
+.perspective-card > div:first-child,
+.retina-tile > div:first-child,
+.bento-tile:not(.bento-tile--wide) > div:first-child {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.iol-card > div:first-child > p,
+.laser-card > div:first-child > p,
+.purpose-card > div:first-child > p,
+.touchpoint-card > div:first-child > p,
+.contact-hub-card > div:first-child > p,
+.perspective-card > div:first-child > .perspective-quote,
+.retina-tile > div:first-child > p,
+.bento-tile:not(.bento-tile--wide) > div:first-child > p,
+.doctor-card__body > p:not(.doctor-card__qual),
+.prep-guide-card__body > p,
+.glaucoma-stage-card > p,
+.exam-protocol-card > p {
+  flex: 1;
+}
+
+.iol-range-bars,
+.laser-beam-bar,
+.doctor-card__meta,
+.prep-steps-mini {
+  margin-top: auto;
+}
